@@ -3,13 +3,14 @@ TM-align User Guide
 <!--- TOC START -->
 Table of Contents
 -----------------
-- [Summary](#Summary)
-- [Utilities](#Utilities)
-  - [pdb2xyz](#pdb2xyz)
-  - [xyz_sfetch](#xyz_sfetch)
-- [File Format](#Format)
-- [License](#License)
-- [Citation](#Citation)
+- [TM-align User Guide](#TM-align-User-Guide)
+  - [Summary](#Summary)
+  - [Utilities](#Utilities)
+    - [pdb2xyz](#pdb2xyz)
+    - [xyz_sfetch](#xyz_sfetch)
+  - [File Format](#File-Format)
+  - [License](#License)
+  - [Citation](#Citation)
 <!--- TOC END -->
 
 Summary
