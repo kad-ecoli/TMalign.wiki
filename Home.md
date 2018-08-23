@@ -39,9 +39,9 @@ This package also comes with utility programs for converting and manipulating xy
 
 File Format
 -----------
-Apart from the standard [Protein Data Bank (PDB)](http://www.wwpdb.org/documentation/file-format-content/format33/sect9.html#ATOM) format coordinate file, TM-align also accepts [SPICKER](https://zhanglab.ccmb.med.umich.edu/SPICKER/) format C&alpha; coordinate file, and its own xyz format file. Additionally, ``TMalign`` and ``pdb2xyz`` can directly read PDB, SPICKER or xyz files compressed in gz or bz2 format, assuming that ``zcat`` or ``bzcat``, respectively, are installed in the user's system.
+Apart from the standard [Protein Data Bank (PDB)](http://www.wwpdb.org/documentation/file-format-content/format33/sect9.html#ATOM) format coordinate file, TM-align also accepts [SPICKER](https://zhanglab.ccmb.med.umich.edu/SPICKER/) format C&alpha; coordinate file, and its own xyz format file. Additionally, ``TMalign`` and ``pdb2xyz`` (but not ``xyz_sfetch``) can directly read PDB, SPICKER or xyz files compressed in gz or bz2 format, assuming that ``zcat`` or ``bzcat``, respectively, are installed in the user's system.
 
-The xyz format file for TM-align is similar to the standard [xyz](https://openbabel.org/docs/dev/FileFormats/XYZ_cartesian_coordinates_format.html) format except that only C&alpha; atom is included and that the first column is residue type instead of atom type. An example xyz file with two entries are show below:
+The xyz format file for TM-align is similar to the standard [xyz](https://openbabel.org/docs/dev/FileFormats/XYZ_cartesian_coordinates_format.html) format except that only C&alpha; atom is included and that the first column is residue type instead of atom type. An example xyz file with two entries is shown below:
 
 ```
 13
