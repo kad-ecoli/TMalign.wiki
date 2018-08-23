@@ -84,7 +84,8 @@ DISCLAIMER:
 
 Citation
 --------
-If you find TM-align useful in your research, please cite the first paper. Additionally, if you use "-fast" option for fast TM-align calculation, please cite the second paper.
+If you find TM-align useful in your research, please cite the first paper. Additionally, if you use the ``-byresi`` option for TM-score superposition without re-alignment, please cite the second paper; if you use the ``-fast`` option for fast TM-align calculation, please cite the third paper.
 
 1. Yang Zhang and Jeffrey Skolnick. ["TM-align: a protein structure alignment algorithm based on the TM-score."](https://doi.org/10.1093/nar/gki524) Nucleic acids research 33.7 (2005): 2302-2309.
-2. Runze Dong, Shuo Pan, Zhenling Peng, Yang Zhang, and Jianyi Yang. ["mTM-align: a server for fast protein structure database search and multiple protein structure alignment."](https://doi.org/10.1093/nar/gky430) Nucleic acids research (2018).
+2. Zhang, Yang, and Jeffrey Skolnick. ["Scoring function for automated assessment of protein structure template quality."](https://doi.org/10.1002/prot.20264) Proteins: Structure, Function, and Bioinformatics 57.4 (2004): 702-710.
+3. Runze Dong, Shuo Pan, Zhenling Peng, Yang Zhang, and Jianyi Yang. ["mTM-align: a server for fast protein structure database search and multiple protein structure alignment."](https://doi.org/10.1093/nar/gky430) Nucleic acids research (2018).
