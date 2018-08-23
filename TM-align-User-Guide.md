@@ -7,6 +7,7 @@ Table of Contents
 - [Utilities](#Utilities)
   - [pdb2xyz](#pdb2xyz)
   - [xyz_sfetch](#xyz_sfetch)
+- [File Format](#Format)
 - [License](#License)
 - [Citation](#Citation)
 <!--- TOC END -->
@@ -23,7 +24,48 @@ Utilities
 This package also comes with utility programs for converting and manipulating xyz format file specific for this TM-align package. They are:
 
 ### pdb2xyz
+``pdb2xyz`` convert PDB file or a folder of PDB files into one xyz format file, typically with multiple entries.
+
 ### xyz_sfetch
+``xyz_sfetch`` can retrieve entries from a big xyz format file with multiple entries. Fetching entries by xyz_sfetch requires the source xyz format file being indexed by ``xyz_sfetch`` first, which is a fast process (~2 s for [LOMETS' PDB70 library](https://zhanglab.ccmb.med.umich.edu/library/) with ~70000 entries). The time of fetching operation scales linearly with the length of entry list, but is almost unrelated to the size of xyz file. Therefore, this program is designed for fetch a small number of entries from a big xyz file: fetching the whole PDB70 from PDB70 itself take \~0.5 min; fetching 1000 entries from PDB70 only takes 1\~2 s.
+
+File Format
+-----------
+Apart from the standard [Protein Data Bank (PDB)](http://www.wwpdb.org/documentation/file-format-content/format33/sect9.html#ATOM) format coordinate file, TM-align also accepts [SPICKER](https://zhanglab.ccmb.med.umich.edu/SPICKER/) format C&alpha; coordinate file, and its own xyz format file. Additionally, ``TMalign`` and ``pdb2xyz`` can directly read PDB, SPICKER or xyz files compressed in gz or bz2 format, assuming that ``zcat`` or ``bzcat``, respectively, are installed in the user's system.
+
+The xyz format file for TM-align is similar to the standard [xyz](https://openbabel.org/docs/dev/FileFormats/XYZ_cartesian_coordinates_format.html) format except that only C&alpha; atom is included and that the first column is residue type instead of atom type. An example xyz file with two entries are show below:
+
+```
+13
+5w4kA
+S   72.311  -51.185   -2.918
+P   73.936  -53.176   -5.841
+G   70.928  -52.645   -6.676
+N   71.123  -49.079   -7.785
+A   77.496  -48.353   -8.621
+S   78.090  -52.061   -7.844
+S   76.393  -58.239   -7.639
+N   74.811  -59.905   -4.562
+S   72.182  -57.623   -3.594
+A   68.953  -56.708   -4.982
+S   65.951  -58.235   -6.834
+A   64.856  -59.057  -10.404
+N   65.245  -56.660  -13.331
+11
+6b1tW
+G   90.717   92.122  308.228
+L   93.058   92.926  305.367
+R   91.495   96.358  304.879
+F   92.711   97.742  308.205
+P   95.456  100.350  307.654
+S   98.908   99.779  309.067
+K  100.010  101.232  312.405
+M  102.553  104.041  312.017
+F  103.757  106.727  314.397
+G  101.546  109.763  313.957
+G   99.622  108.487  310.948
+```
+Here, 13 in the first line is chain length (the number of residues) and the second line is the name of entry (5w4kA). The next 13 lines are the C&alpha; atom coordinates of all 13 residues: position 1 is amino acid type; position 3-10, 12-19, and 21-28 are the X, Y, and Z coordinates, respectively. The next entry (6b1tW with 11 residues) follows without empty line.
 
 License
 -------
@@ -44,5 +86,5 @@ Citation
 --------
 If you find TM-align useful in your research, please cite the first paper. Additionally, if you use "-fast" option for fast TM-align calculation, please cite the second paper.
 
-1. Yang Zhang and Jeffrey Skolnick. "TM-align: a protein structure alignment algorithm based on the TM-score." Nucleic acids research 33.7 (2005): 2302-2309.
-2. Runze Dong, Shuo Pan, Zhenling Peng, Yang Zhang, and Jianyi Yang. "mTM-align: a server for fast protein structure database search and multiple protein structure alignment." Nucleic acids research (2018).
+1. Yang Zhang and Jeffrey Skolnick. ["TM-align: a protein structure alignment algorithm based on the TM-score."](https://doi.org/10.1093/nar/gki524) Nucleic acids research 33.7 (2005): 2302-2309.
+2. Runze Dong, Shuo Pan, Zhenling Peng, Yang Zhang, and Jianyi Yang. ["mTM-align: a server for fast protein structure database search and multiple protein structure alignment."](https://doi.org/10.1093/nar/gky430) Nucleic acids research (2018).
