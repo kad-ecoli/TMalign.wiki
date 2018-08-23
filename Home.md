@@ -4,6 +4,7 @@ TM-align User Guide
 Table of Contents
 -----------------
 - [Summary](#summary)
+- [Installation](#installation)
 - [Utilities](#utilities)
   - [pdb2xyz](#pdb2xyz)
   - [xyz_sfetch](#xyz_sfetch)
@@ -17,6 +18,13 @@ Summary
 [TM-align](https://zhanglab.ccmb.med.umich.edu/TM-align/) is pairwise protein structure alignment program. This C++ version implements a number of additional options not available in the original Fortran version, including the [fTM-align](http://yanglab.nankai.edu.cn/mTM-align/) algorithm (the ``-fast`` option), pairwise alignments between a large number of files (the ``-dir``, ``-dir1``, ``-dir2``, and ``-suffix`` option), alignment for each chain in multi-chain PDB files (the ``-ter``, and ``-split`` option), alternative input and output format (the ``-infmt1``, ``-infmt2``, and ``outfmt`` option), alignment for RNA/DNA, and emulation of [TM-score](https://zhanglab.ccmb.med.umich.edu/TM-score/) program. A full list of options are available by
 ```bash
 TMalign -h
+```
+
+Installation
+------------
+This package is developed and test on 64 bit Linux only, although it should in theory work on any POSIX compliant operating system such as macOS. This program requires ``g++`` and ``make``. To build the program, just type
+```bash
+make
 ```
 
 Utilities
