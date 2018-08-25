@@ -37,9 +37,12 @@ This package also comes with utility programs for converting and manipulating xy
 #### xyz_sfetch
 ``xyz_sfetch`` can retrieve entries from a big xyz format file with multiple entries. Fetching entries by xyz_sfetch requires the source xyz format file being indexed by ``xyz_sfetch`` first, which is a fast process (~2 s for [LOMETS' PDB70 library](https://zhanglab.ccmb.med.umich.edu/library/) with ~70000 entries). The time of fetching operation scales linearly with the length of entry list, but is almost unrelated to the size of xyz file. Therefore, this program is designed for fetch a small number of entries from a big xyz file: fetching the whole PDB70 from PDB70 itself take \~0.5 min; fetching 1000 entries from PDB70 only takes 1\~2 s.
 
+#### pdb2fasta
+``pdb2fasta`` extracts FASTA format amino acid (or nucleotide) sequence from PDB or xyz format file. This program can be used for checking xyz file integrity: if one of the chains in an xyz file is corrupted, the last sequence ouput by ``pdb2fasta`` will be the corrupted chain instead of the last chain in the whole xyz file.
+
 File Format
 -----------
-Apart from the standard [Protein Data Bank (PDB)](http://www.wwpdb.org/documentation/file-format-content/format33/sect9.html#ATOM) format coordinate file, TM-align also accepts [SPICKER](https://zhanglab.ccmb.med.umich.edu/SPICKER/) format C&alpha; coordinate file, and its own xyz format file. Additionally, ``TMalign`` and ``pdb2xyz`` (but not ``xyz_sfetch``) can directly read PDB, SPICKER or xyz files compressed in gz or bz2 format, assuming that ``zcat`` or ``bzcat``, respectively, are installed in the user's system.
+Apart from the standard [Protein Data Bank (PDB)](http://www.wwpdb.org/documentation/file-format-content/format33/sect9.html#ATOM) format coordinate file, TM-align also accepts [SPICKER](https://zhanglab.ccmb.med.umich.edu/SPICKER/) format C&alpha; coordinate file, and its own xyz format file. Additionally, ``TMalign``, ``pdb2xyz`` and ``pdb2fasta`` (but not ``xyz_sfetch``) can directly read PDB, SPICKER or xyz files compressed in gz or bz2 format, assuming that ``zcat`` or ``bzcat``, respectively, are installed in the user's system.
 
 The xyz format file for TM-align is similar to the standard [xyz](https://openbabel.org/docs/dev/FileFormats/XYZ_cartesian_coordinates_format.html) format except that only C&alpha; atom is included and that the first column is residue type instead of atom type. An example xyz file with two entries is shown below:
 
