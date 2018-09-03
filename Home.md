@@ -94,9 +94,9 @@ DISCLAIMER:
     copyright notice appear in all copies or substantial portions of
     the Software. It is provided "as is" without express or implied warranty.
 
-Citation
---------
-If you find TM-align useful in your research, please cite the first paper. Additionally, if you use the ``-byresi`` option for TM-score superposition without re-alignment, please cite the second paper; if you use the ``-fast`` option for fast TM-align calculation, please cite the third paper.
+References
+----------
+If you find TM-align useful in your research, please cite the first paper listed below. If you use the ``-byresi`` option for TM-score superposition without re-alignment, please cite the second paper. If you use the ``-fast`` option for fast TM-align calculation, please cite the third paper.
 
 1. Yang Zhang and Jeffrey Skolnick. ["TM-align: a protein structure alignment algorithm based on the TM-score."](https://doi.org/10.1093/nar/gki524) Nucleic acids research 33.7 (2005): 2302-2309.
 2. Zhang, Yang, and Jeffrey Skolnick. ["Scoring function for automated assessment of protein structure template quality."](https://doi.org/10.1002/prot.20264) Proteins: Structure, Function, and Bioinformatics 57.4 (2004): 702-710.
