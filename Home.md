@@ -11,7 +11,7 @@ Table of Contents
   - [pdb2fasta](#pdb2fasta)
 - [File Format](#file-format)
 - [License](#license)
-- [References](#citation)
+- [References](#references)
 <!--- TOC END -->
 
 Summary
