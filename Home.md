@@ -9,6 +9,7 @@ Table of Contents
   - [pdb2xyz](#pdb2xyz)
   - [xyz_sfetch](#xyz_sfetch)
   - [pdb2fasta](#pdb2fasta)
+  - [se](#se)
 - [File Format](#file-format)
 - [License](#license)
 - [References](#references)
@@ -41,9 +42,12 @@ This package also comes with utility programs for converting and manipulating xy
 #### pdb2fasta
 ``pdb2fasta`` extracts FASTA format amino acid (or nucleotide) sequence from PDB or xyz format file. This program can be used for checking xyz file integrity: if one of the chains in an xyz file is corrupted, the last sequence ouput by ``pdb2fasta`` will be the corrupted chain instead of the last chain in the whole xyz file. Therefore, simply checking the number of entries from ``xyz_sfetch`` and that from ``pdb2fasta`` from the same xyz file can quickly identify corrupted chain.
 
+#### se
+``se`` extracts sequence alignment from a pair of superposed structure.
+
 File Format
 -----------
-Apart from the standard [Protein Data Bank (PDB)](http://www.wwpdb.org/documentation/file-format-content/format33/sect9.html#ATOM) format coordinate file, TM-align also accepts [SPICKER](https://zhanglab.ccmb.med.umich.edu/SPICKER/) format C&alpha; coordinate file, and its own xyz format file. Additionally, ``TMalign``, ``pdb2xyz`` and ``pdb2fasta`` (but not ``xyz_sfetch``) can directly read PDB, SPICKER or xyz files compressed in gz or bz2 format, assuming that ``zcat`` or ``bzcat``, respectively, are installed in the user's system.
+Apart from the standard [Protein Data Bank (PDB)](http://www.wwpdb.org/documentation/file-format-content/format33/sect9.html#ATOM) format coordinate file, TM-align also accepts [SPICKER](https://zhanglab.ccmb.med.umich.edu/SPICKER/) format C&alpha; coordinate file, and its own xyz format file. Additionally, ``TMalign``, ``se``, ``pdb2xyz`` and ``pdb2fasta`` (but not ``xyz_sfetch``) can directly read PDB, SPICKER or xyz files compressed in gz or bz2 format, assuming that ``zcat`` or ``bzcat``, respectively, are installed in the user's system.
 
 The xyz format file for TM-align is similar to the standard [xyz](https://openbabel.org/docs/dev/FileFormats/XYZ_cartesian_coordinates_format.html) format except that only C&alpha; atom is included and that the first column is residue type instead of atom type. An example xyz file with two entries is shown below:
 
