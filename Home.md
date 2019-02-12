@@ -9,7 +9,9 @@ Table of Contents
   - [pdb2xyz](#pdb2xyz)
   - [xyz_sfetch](#xyz_sfetch)
   - [pdb2fasta](#pdb2fasta)
+  - [pdb2ss](#pdb2ss)
   - [se](#se)
+  - [NWalign](#NWalign)
 - [File Format](#file-format)
 - [License](#license)
 - [References](#references)
@@ -44,6 +46,12 @@ This package also comes with utility programs for converting and manipulating xy
 
 #### se
 ``se`` extracts sequence alignment from a pair of superposed structure.
+
+#### NWalign
+``NWalign`` performs Needleman-Wunsch global sequence alignment between a pair of sequences.
+
+#### pdb2ss
+``pdb2ss`` assigns secondary structure for a protein or RNA molecule.
 
 File Format
 -----------
@@ -86,10 +94,10 @@ Here, 13 in the first line is chain length (the number of residues) and the seco
 License
 -------
 This is a re-implementation of TM-align algorithm in C/C++. The code was
-written by Jianyi Yang and later updated by Jianjie Wu at The Yang Zhang
-lab, Department of Computational Medicine and Bioinformatics, University of
-Michigan, 100 Washtenaw Avenue, Ann Arbor, MI 48109-2218. Please report bugs
-and questions to zhng@umich.edu
+written by Jianyi Yang and later updated by Jianjie Wu, Sha Gong, and
+Chengxin Zhang at The Yang Zhang lab, Department of Computational Medicine
+and Bioinformatics, University of Michigan, 100 Washtenaw Avenue, Ann Arbor,
+MI 48109-2218. Please report bugs and questions to yangzhanglab@umich.edu
 
 DISCLAIMER: 
     Permission to use, copy, modify, and distribute this program for
@@ -100,8 +108,9 @@ DISCLAIMER:
 
 References
 ----------
-If you find TM-align useful in your research, please cite the first paper listed below. If you use the ``-byresi`` option for TM-score superposition without re-alignment, please cite the second paper instead. If you use the ``-fast`` option for fast TM-align calculation, please cite the third paper.
+If you find TM-align useful in your research, please cite the first paper listed below. If you use the ``-byresi`` option for TM-score superposition without re-alignment, please cite the second paper instead. If you use the ``-fast`` option for fast TM-align calculation, please cite the third paper. If you use the program for RNA/DNA structure alignment, please cite the fourth paper/
 
 1. Yang Zhang and Jeffrey Skolnick. ["TM-align: a protein structure alignment algorithm based on the TM-score."](https://doi.org/10.1093/nar/gki524) Nucleic acids research 33.7 (2005): 2302-2309.
 2. Zhang, Yang, and Jeffrey Skolnick. ["Scoring function for automated assessment of protein structure template quality."](https://doi.org/10.1002/prot.20264) Proteins: Structure, Function, and Bioinformatics 57.4 (2004): 702-710.
 3. Runze Dong, Shuo Pan, Zhenling Peng, Yang Zhang, and Jianyi Yang. ["mTM-align: a server for fast protein structure database search and multiple protein structure alignment."](https://doi.org/10.1093/nar/gky430) Nucleic acids research (2018).
+4. Sha Gong, Chengxin Zhang, Yang Zhang, RNA-align: quick and accurate alignment of RNA 3D structures based on size-independent TM-score<sub>RNA</sub>. Bioinformatics (2019)
