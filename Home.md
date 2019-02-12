@@ -33,7 +33,7 @@ make
 
 Utilities
 ---------
-This package also comes with utility programs for converting and manipulating xyz format file specific for this TM-align package. They are:
+This package also comes with utility programs for converting and manipulating PDB, PDBx/mmCIF, and xyz format structure files specific for this TM-align package. They are:
 
 #### pdb2xyz
 ``pdb2xyz`` convert PDB file or a folder of PDB files into one xyz format file, typically with multiple entries.
